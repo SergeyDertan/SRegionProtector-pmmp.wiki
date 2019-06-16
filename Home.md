@@ -1,0 +1,1 @@
+Almost everything equal to the nukkit version, so u can use [WIKI](https://github.com/SergeyDertan/SRegionProtector/wiki)
